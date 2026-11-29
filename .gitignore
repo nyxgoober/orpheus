@@ -1,0 +1,7 @@
+config.yml
+orpheus.db
+__pycache__/
+*.pyc
+.local/
+.venv/
+bin/ffmpeg

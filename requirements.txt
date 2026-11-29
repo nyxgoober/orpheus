@@ -1,0 +1,5 @@
+discord.py[voice]>=2.6.4,<3
+# discord.py 2.7.1 sends silent voice packets with davey >= 0.2
+davey>=0.1.7,<0.2
+yt-dlp
+PyYAML

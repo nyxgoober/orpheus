@@ -1,0 +1,27 @@
+# Global configuration. Copy to config.yml and fill in your bot token.
+discord_token: "your-bot-token-here"
+dev_guild_id: null          # optional server ID for instant slash-command updates
+ffmpeg_path: null           # optional override for bin/ffmpeg
+idle_timeout: 300
+max_playlist_items: 50
+default_volume: 0.5
+
+# Global SponsorBlock defaults. Per-server toggles are stored in orpheus.db
+# and can be changed in Discord with /sponsorblock false.
+sponsorblock_enabled: true
+sponsorblock_categories:
+  - music_offtopic
+  - sponsor
+
+# Admin user IDs (no admin commands are enabled when this is empty/invalid).
+admin_ids:
+  - 123456789012345678
+# admin_id: 123456789012345678   # legacy single-ID form, still accepted
+code_expiry_days: 7
+unauthorized_leave_hours: 0      # 0 disables auto-leave
+
+# Aggregator channels whose uploads are allowed. Matched against yt-dlp's real
+# @handle (uploader_id / uploader_url), not the display channel name.
+# Their artist field is hidden in Now Playing since it is not the real artist.
+allowed_unofficial_channels:
+  - JXSBPOFFICIAL
